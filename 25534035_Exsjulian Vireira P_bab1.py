@@ -13,4 +13,4 @@ if len(cart_prices) > 0:
     average_price = subtotal / len(cart_prices)
     print("Rata-rata harga barang:", average_price)
 else:
-    print("Keranjang masih kosong.")
+    print("Keranjang masih koskdasjfhjsafong.")
